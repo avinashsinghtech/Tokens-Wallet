@@ -20,3 +20,4 @@
 2026-12-04 distribution/DISTRIBUTION_PLAN.md
 2026-12-05 distribution/PRODUCT_HUNT_DRAFT.md
 2026-12-06 distribution/README-marketplace.md
+2026-12-07 docs/enterprise-agent-payment-compatibility.md
