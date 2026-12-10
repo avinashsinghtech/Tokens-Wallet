@@ -23,3 +23,4 @@
 2026-12-07 docs/enterprise-agent-payment-compatibility.md
 2026-12-08 docs/kya-spec.md
 2026-12-09 docs/plans/2026-10-31-1244-feat-x402-fail-closed-spotcheck-plan.md
+2026-12-10 docs/security-remediation.md
