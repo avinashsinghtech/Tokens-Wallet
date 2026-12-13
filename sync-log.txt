@@ -26,3 +26,4 @@
 2026-12-10 docs/security-remediation.md
 2026-12-11 docs/x402-integration.md
 2026-12-12 eslint.config.mjs
+2026-12-13 examples/_example-safety.ts
