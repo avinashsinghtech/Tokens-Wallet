@@ -28,3 +28,4 @@
 2026-12-12 eslint.config.mjs
 2026-12-13 examples/_example-safety.ts
 2026-12-14 examples/cross-chain-identity.ts
+2026-12-16 examples/micropayment-agent.ts
