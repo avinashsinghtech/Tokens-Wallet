@@ -30,3 +30,4 @@
 2026-12-14 examples/cross-chain-identity.ts
 2026-12-16 examples/micropayment-agent.ts
 2026-12-16 examples/settlement-test/.env.example
+2026-12-17 examples/settlement-test/README.md
