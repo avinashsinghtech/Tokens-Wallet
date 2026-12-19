@@ -32,3 +32,4 @@
 2026-12-16 examples/settlement-test/.env.example
 2026-12-17 examples/settlement-test/README.md
 2026-12-18 examples/settlement-test/self-test.ts
+2026-12-19 examples/settlement-test/server.ts
