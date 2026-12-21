@@ -34,3 +34,4 @@
 2026-12-18 examples/settlement-test/self-test.ts
 2026-12-19 examples/settlement-test/server.ts
 2026-12-20 examples/trading-agent.ts
+2026-12-21 examples/x402-payment.ts
