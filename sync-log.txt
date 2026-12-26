@@ -39,3 +39,4 @@
 2026-12-23 logo-512.png
 2026-12-24 logo.png
 2026-12-25 package-lock.json
+2026-12-26 scripts/AGENTS.md
