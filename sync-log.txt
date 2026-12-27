@@ -40,3 +40,4 @@
 2026-12-24 logo.png
 2026-12-25 package-lock.json
 2026-12-26 scripts/AGENTS.md
+2026-12-27 scripts/security-scan.mjs
