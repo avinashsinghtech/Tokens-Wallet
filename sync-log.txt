@@ -41,3 +41,4 @@
 2026-12-25 package-lock.json
 2026-12-26 scripts/AGENTS.md
 2026-12-27 scripts/security-scan.mjs
+2026-12-28 src/AGENTS.md
