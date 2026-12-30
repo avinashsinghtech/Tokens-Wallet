@@ -43,3 +43,4 @@
 2026-12-27 scripts/security-scan.mjs
 2026-12-28 src/AGENTS.md
 2026-12-29 src/__tests__/convenience.test.ts
+2026-12-30 src/abi.ts
