@@ -45,3 +45,4 @@
 2026-12-29 src/__tests__/convenience.test.ts
 2026-12-30 src/abi.ts
 2026-12-31 src/bridge/__tests__/attestation.test.ts
+2027-01-01 src/bridge/__tests__/burn-submission.test.ts
